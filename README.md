@@ -1,16 +1,49 @@
-## Hi there 👋
+# Vesper Core Lab
 
-<!--
-**vesper-core-lab/vesper-core-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building Vesper, an experimental AI Agent Operating System for governed workflows, object-based operations, and industry-specific modules.
 
-Here are some ideas to get you started:
+## What is Vesper?
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Vesper is not designed as a simple chatbot.
+
+It is designed as an AI Agent Operating System that explores:
+
+- Governed workflows
+- Object-based operations
+- Event-driven coordination
+- Approval and guardrail layers
+- Industry-specific modules
+- Long-term operational memory
+
+## Current Public Work
+
+The public architecture repository is here:
+
+- [Vesper Architecture](https://github.com/vesper-core-lab/vesper-architecture)
+
+It contains:
+
+- Public architecture notes
+- Governance-first design principles
+- Object System direction
+- Public roadmap
+- Synthetic MCN demo examples
+- Build logs
+
+## Current Private Work
+
+The core implementation is currently private while the system is under active prototyping.
+
+Private work includes:
+
+- Runtime implementation
+- Production configuration
+- Internal object persistence
+- Business-sensitive workflows
+- Customer or interview materials
+
+## First Industry Direction
+
+The first validation direction is MCN and cross-border e-commerce operations.
+
+The long-term direction is to explore how AI Agent Operating Systems can support structured enterprise workflows across different industries.
